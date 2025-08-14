@@ -10,13 +10,13 @@ def main():
             print("Invalid date format or value.")
             continue
 
-        age = Helper.calculateAgeAsYears(date)
+        age = Helper.calculateAge(date, "year")
         print(f"Your age in years is: {age}")
 
-        age = Helper.calculateAgeAsMonths(date)
+        age = Helper.calculateAge(date, "month")
         print(f"Your age in months is: {age}")
 
-        age = Helper.calculateAgeAsDays(date)
+        age = Helper.calculateAge(date, "day")
         print(f"Your age in days is: {age}")
 
 if __name__ == "__main__":
