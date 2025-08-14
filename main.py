@@ -1,8 +1,16 @@
-from utils.helper import Helper
+from datetime import datetime
 
 def main():
-    year_now = Helper.getYearNow()
-    print(f"The current year is: {year_now}")
+    while True:
+        date = input("Enter a date (YYYY-MM-DD): ").strip()
+        try:
+            date = datetime.strptime(date, "%Y-%m-%d")
+        except ValueError:
+            print("Invalid date format or value.")
+            continue
+
+        year = date.year
+        print(f"The year is: {year}")
 
 if __name__ == "__main__":
     main()
