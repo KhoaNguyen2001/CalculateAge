@@ -1,4 +1,5 @@
 from datetime import datetime
+from utils.helper import Helper
 
 def main():
     while True:
@@ -9,8 +10,8 @@ def main():
             print("Invalid date format or value.")
             continue
 
-        year = date.year
-        print(f"The year is: {year}")
+        age = Helper.calculateAge(date)
+        print(f"Your age is: {age}")
 
 if __name__ == "__main__":
     main()
